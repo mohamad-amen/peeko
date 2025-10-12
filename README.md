@@ -1,16 +1,38 @@
-# peeko
 
-A new Flutter project.
 
-## Getting Started
+<h1 align="center">
+<img src="assets/peeko icon.png" height=50  style="vertical-align: middle" alt="Peeko logo" />
+Peeko
+</h1>
 
-This project is a starting point for a Flutter application.
+<p align="center">
+Peeko is a social media application inspired by TikTok short videos experience, letting users share and explore short videos.
+</p>
 
-A few resources to get you started if this is your first Flutter project:
+<p align="center" >
+    <img src="assets/screenshots.png" width="1040px" />
+</p>
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Features
+
+- Auth
+- Profiles
+- Upload videos
+- Likes
+- Comments
+- Scroll infinitely and explore videos
+- Share videos
+- Deep Linking
+- View Specific user's videos
+
+## Teck Stack
+
+- Flutter
+  - Http
+  - Provider
+  - GoRouter
+  - GetIt
+  - Shared Preferences
+
+- MERN Stack <a href="https://github.com/MoBakour/peeko">Peeko API</a> made by <a href="https://github.com/MoBakour">MoBakour</a>
