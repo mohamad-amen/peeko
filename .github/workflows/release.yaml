@@ -63,7 +63,7 @@ jobs:
             build/app/outputs/flutter-apk/app-x86_64-release.apk
 
       - name: Upload APK files to GitHub Releases
-        uses: softprops/action-gh-release@v1 # this action only works with tags, otherwise run will fail
+        uses: softprops/action-gh-release@v2 # this action only works with tags, otherwise run will fail
         with:
           name: ${{ github.ref_name }} 
           tag_name: ${{ github.ref_name }}
