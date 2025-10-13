@@ -37,6 +37,9 @@ jobs:
           echo "keyAlias=${{ secrets.KEY_ALIAS }}" >> android/key.properties
           echo "storeFile=release-key.jks" >> android/key.properties
 
+      - name: Accept Android licenses
+        run: yes | flutter doctor --android-licenses
+        
       - name: Run Flutter doctor
         run: flutter doctor -v
 
