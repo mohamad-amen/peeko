@@ -26,6 +26,17 @@ jobs:
           java-version: '17' # use Java 17 or higher
           distribution: 'temurin'
 
+      - name: Decode keystore
+        run: |
+          echo "${{ secrets.STORE_FILE_BASE64 }}" | base64 --decode > android/app/release-key.jks
+
+      - name: Create key.properties
+        run: |
+          echo "storePassword=${{ secrets.STORE_PASSWORD }}" >> android/key.properties
+          echo "keyPassword=${{ secrets.KEY_PASSWORD }}" >> android/key.properties
+          echo "keyAlias=${{ secrets.KEY_ALIAS }}" >> android/key.properties
+          echo "storeFile=release-key.jks" >> android/key.properties
+
       - name: Run Flutter doctor
         run: flutter doctor -v
 
@@ -38,6 +49,9 @@ jobs:
       - name: Build ABI specific APKs
         run: flutter build apk --release --split-per-abi
 
+      - name: Cleanup secrets
+        run: rm android/app/release-key.jks android/key.properties
+
       - name: Upload APK files to artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -47,7 +61,6 @@ jobs:
             build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
             build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
             build/app/outputs/flutter-apk/app-x86_64-release.apk
-
 
       - name: Upload APK files to GitHub Releases
         uses: softprops/action-gh-release@v1 # this action only works with tags, otherwise run will fail
