@@ -39,12 +39,9 @@ jobs:
 
       - name: Accept Android licenses
         run: yes | flutter doctor --android-licenses
-        
+
       - name: Run Flutter doctor
         run: flutter doctor -v
-
-      - name: Install dependencies
-        run: flutter pub get
 
       - name: Build fat APK
         run: flutter build apk --release
