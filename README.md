@@ -1,6 +1,5 @@
-
 <p align="center">
-<img src="assets/peeko icon.png" height=100 alt="Peeko logo" />
+  <img src="assets/peeko icon.png" height=100 alt="Peeko logo" />
 </p>
 
 <h1 align="center">
@@ -20,7 +19,6 @@ Peeko is a social media application inspired by TikTok short videos experience, 
 <p align="center" >
     <img src="assets/screenshots.png" width="1040px" />
 </p>
-
 
 ## Features
 
@@ -43,3 +41,4 @@ Peeko is a social media application inspired by TikTok short videos experience, 
   - GetIt
   - Shared Preferences
 - MERN Stack <a href="https://github.com/MoBakour/peeko">Peeko API</a> made by <a href="https://github.com/MoBakour">MoBakour</a>
+  
